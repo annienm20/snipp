@@ -68,7 +68,9 @@ margin-bottom: 200px;
 .text1image {
     width: 20%;
     border-radius: 100px;
-    padding-top: 10px;
+    padding-top: 17px;
+    margin-bottom: 10px;
+    margin-left: 10px;
 }
 .box1text1{
 
@@ -315,7 +317,7 @@ border: 1px solid white;
 }
 .cont6body{
     font-size: 15px;
-    width: 8            0%;
+    width: 80%;
     text-align: center;
      margin-bottom: 30px;
 }
@@ -476,15 +478,16 @@ margin-top: 100px;
 .container14{
      display: flex;
      width: 100%;
-     justify-content: center;
+     justify-content: space-around;
      gap: 60px;
-     padding: 50px 0px 100px 0px;
+     padding: 50px 50px 100px 50px;
      background-color: rgb(255, 31, 154);
      color: white;
+    
      
 }
 .cont14box{
-    width: 25%;
+    width: 30%;
 }
 .list-unstyled>li>a{
     color: white;
@@ -551,6 +554,7 @@ margin-top: 100px;
         width: 100%;
         padding-left: 30px;
         padding-right: 30px;
+        text-align: left;
     }
 }
 @media (max-width:900px) {
@@ -561,6 +565,7 @@ margin-top: 100px;
         display: flex;
         flex-direction: column;
         height:auto;margin-top: 10px;
+        padding-right: 10px;
     }
     .box1{
         width: 60%;
@@ -624,5 +629,36 @@ margin-top: 100px;
         width:80%
     } .cont5box3{
         width:80%
+    }
+}
+@media (max-width:430px) {
+    .cont12header{
+        font-size: 40px;
+    }
+    .cont12body{
+        font-size: 18px;
+    }
+
+}
+.owl-item{
+    padding-left: 50px;
+}
+
+@media (max-width:650px) {
+    .box2{
+        display: flex;
+        width: 100%;
+    }
+    .box2>.container{
+        width: 50%;
+    }
+    .box2>.container1{
+        width: 50%;
+    }
+}
+
+@media (max-width:500px) {
+    .cont6header{
+        font-size: 30px;
     }
 }
