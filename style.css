@@ -662,3 +662,15 @@ margin-top: 100px;
         font-size: 30px;
     }
 }
+@media (max-width:645px) {
+    .text1image{
+        width: 18%;
+    }
+    .textheader{
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+    .textbody{
+        font-size: 12px;
+    }
+}
