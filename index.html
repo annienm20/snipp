@@ -26,7 +26,7 @@
 <body><header>
 <nav class="navbar navbar-expand-lg navbar-dark ">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">snippp</a>
+    <a class="navbar-brand" href="#">Snippp</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -72,7 +72,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic1.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -89,7 +89,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic3.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -105,7 +105,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic4.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -124,7 +124,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic1.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -140,7 +140,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic3.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -157,7 +157,7 @@
         <h4 class="textbody">wedsite</h4>
       </div>
       <div class="box1image">
-       <img src="image/pic.png" alt="">
+       <img src="image/pic1.png" alt="">
       </div>
       <div class="box1text1">
         <span class="text1image"><img src="image/person.png" alt=""></span>
@@ -221,7 +221,7 @@
   </div>
 </section>
 <section>
-  <div class="container7 animate__animated animate__fadeInUp animate__delay-0.5s">
+  <div class="container7 fade-scroll">
     <div class="cont7image ">
       <img src="image/pic2.png" alt="">
     </div>
@@ -233,7 +233,7 @@
     </div>
   </div>
 
-  <div class="container8 animate__animated animate__fadeInUp animate__delay-1s"> 
+  <div class="container8 fade-scroll"> 
      <div class="cont7text">
       <h5 class="cont7header">Application</h5>
       <h3 class="cont7header1">Even the all-powerful Pointing has no control</h3>
@@ -243,7 +243,7 @@
       <img src="image/pic3.png" alt="">
     </div></div>
 
-      <div class="container9 animate__animated animate__fadeInUp animate__delay-2s">
+      <div class="container9 fade-scroll">
     <div class="cont7image ">
       <img src="image/pic4.png" alt="">
     </div>
@@ -342,7 +342,7 @@
     <div class="cont13box">
       <div class="box">
         <div class="boximage">
-         <img src="image/pic5.png" alt="">
+         <img src="image/pic3.png" alt="">
         </div>
         <p class="boxtext">
           Even the all-powerful Pointing has no control about the blind texts
@@ -350,7 +350,7 @@
       </div>
        <div class="box">
         <div class="boximage">
-         <img src="image/pic5.png" alt="">
+         <img src="image/pic4.png" alt="">
         </div>
         <p class="boxtext">
         Even the all-powerful Pointing has no control about the blind texts
@@ -445,6 +445,24 @@
       }
     });
   });
+
+
+
+    function revealOnScroll() {
+    const elements = document.querySelectorAll(".fade-scroll");
+
+    elements.forEach((el) => {
+      const windowHeight = window.innerHeight;
+      const elementTop = el.getBoundingClientRect().top;
+
+      if (elementTop < windowHeight - 100) {
+        el.classList.add("show");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+  window.addEventListener("load", revealOnScroll);
 </script>
 
 </body>

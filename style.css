@@ -674,3 +674,14 @@ margin-top: 100px;
         font-size: 12px;
     }
 }
+
+.fade-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.fade-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
